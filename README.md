@@ -3,11 +3,15 @@
   <img src="https://img.shields.io/badge/MACHINE%20LEARNING%20ENGINEER-Predictive%20Modeling%20%26%20Data%20Science-1e3a8a?style=for-the-badge&labelColor=0f172a" />
 </div>
 
+<br/>
+
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=18&duration=2800&pause=1000&color=F97316&center=true&vCenter=true&multiline=true&repeat=true&width=820&height=75&lines=Hi!+You+can+call+me+Sharp+%E2%9A%A1;Tabular+ML,+Gradient+Boosting+%26+Deep+Learning;Turning+Raw+Data+into+Reliable+Models" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2800&pause=1000&color=F97316&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=115&line=36&lines=Hi!+You+can+call+me+Sharp+%F0%9F%97%A1%EF%B8%8F;Tabular+ML,+Gradient+Boosting+%26+Deep+Learning;Turning+Raw+Data+into+Reliable+Models" alt="Typing SVG" />
   </a>
 </div>
+
+<br/>
 
 <div align="center">
   <a href="https://www.kaggle.com/hafizhhirawan" target="_blank">
@@ -23,7 +27,7 @@
 
 ---
 
-### 🧠 About Me
+### 👁️‍🗨️ About Me
 
 * **Identity:** **Sharp** (`/ʃɑːp/`) — Machine Learning Engineer & Computer Engineering student.
 * **Core Focus:** Tabular modeling, gradient boosting optimization, feature engineering, and deep learning / computer vision pipelines.
@@ -32,8 +36,6 @@
 ---
 
 ### 🛠️ Tech Stack & ML Arsenal
-
----
 
 #### **Languages & Environments**
 <p>
