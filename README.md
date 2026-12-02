@@ -1,4 +1,4 @@
-## Hi! you can call me Sharp!
+<!---## Hi! you can call me Sharp!
 
 #### Languages & Tools
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -25,7 +25,7 @@
 ![SVM](https://img.shields.io/badge/SVM-E67E22?style=for-the-badge&logoColor=white)
 ![Naive Bayes](https://img.shields.io/badge/Naive_Bayes-16A085?style=for-the-badge&logoColor=white)
 
----
+---  --->
 
 <!---### Stats:
 
@@ -39,3 +39,47 @@
 <!-- <p align="right">
 <img src="https://media1.tenor.com/m/ifkwAe47j_IAAAAC/si-endfield.gif" width="290" alt="Si1" /> <img src="https://media.tenor.com/62-aXIQUtvQAAAAM/amazing-adorable.gif" width="159" alt="Larry1" />
 </p> -->
+
+
+<!-- HEADER BANNER -->
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f172a,50:1e3a8a,100:ea580c&height=200&section=header&text=SHARP%20%2F%20%CA%83%C9%91%CB%90p&fontSize=42&fontColor=ffffff&fontAlignY=38&desc=Machine%20Learning%20Engineer%20%7C%20Predictive%20Modeling%20%26%20Data%20Science&descAlignY=58&descSize=16&animation=fadeIn" width="100%" />
+</div>
+
+<!-- TYPING ANIMATION (TEKS BERGERAK) -->
+<div align="center">
+  <a href="https://git.io/typing-svg">
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=F97316&center=true&vCenter=true&multiline=true&repeat=true&width=750&height=90&lines=Hi!+You+can+call+me+Sharp+%E2%9A%A1;Building+High-Precision+Tabular+%26+Deep+Learning+Models;Turning+Raw+Data+into+Actionable+Intelligence" alt="Typing SVG" />
+  </a>
+</div>
+
+<!-- SOCIAL & PORTFOLIO BUTTONS (TERMASUK KAGGLE) -->
+<div align="center">
+  <a href="https://www.kaggle.com/hafizhhirawan" target="_blank">
+    <img src="https://img.shields.io/badge/Kaggle-Portfolio_%26_Notebooks-20BEFF?style=for-the-badge&logo=kaggle&logoColor=white" alt="Kaggle" />
+  </a>
+  <a href="mailto:sharpkatana08@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-sharpkatana08%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
+  </a>
+  <img src="https://komarev.com/ghpvc/?username=shxrp08&label=Profile%20Views&color=f97316&style=for-the-badge" alt="Profile Views" />
+</div>
+
+<br/>
+
+---
+
+### 🧠 About Me & Engineering Focus
+```python
+class SharpMLEngineer:
+    def __init__(self):
+        self.alias = "Sharp (/ʃɑːp/)"
+        self.role = "Machine Learning Engineer"
+        self.core_focus = [
+            "Tabular Data & Gradient Boosting Optimization",
+            "Computer Vision & Deep Neural Networks",
+            "End-to-End ML Pipelines & Feature Engineering"
+        ]
+        self.motto = "First-principles thinking, zero wasted features."
+
+    def current_status(self):
+        return "Experimenting on Kaggle, refining models, and shipping clean code."
