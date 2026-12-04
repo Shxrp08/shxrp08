@@ -5,11 +5,13 @@
 
 <br/>
 
+
 <div align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=3000&pause=2000&color=F97316&center=true&vCenter=true&multiline=true&repeat=true&width=860&height=115&line=36&lines=Hi!+You+can+call+me+Sharp+!;Tabular+ML,+Gradient+Boosting+%26+Deep+Learning;Turning+Raw+Data+into+Reliable+Models" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=18&duration=2000&pause=800&color=F97316&center=true&vCenter=true&multiline=true&repeat=false&width=860&height=115&line=36&lines=Hi!+You+can+call+me+Sharp+!;Tabular+ML,+Gradient+Boosting+%26+Deep+Learning;Turning+Raw+Data+into+Reliable+Models" alt="Typing SVG" />
   </a>
 </div>
+
 
 <br/>
 
