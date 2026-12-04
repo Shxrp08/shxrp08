@@ -33,7 +33,7 @@
 
 ### 👁️‍🗨️ About Me
 
-* **Identity:** **Sharp** (`/ʃɑːp/`) — Machine Learning Engineer & Computer Engineering student.
+* **Identity:** Machine Learning Engineer & Computer Engineering student.
 * **Core Focus:** Tabular modeling, gradient boosting optimization, feature engineering, and deep learning / computer vision pipelines.
 * **Approach:** *First-principles thinking, clean experiments, and measurable validation.*
 
